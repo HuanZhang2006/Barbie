@@ -6,8 +6,8 @@
 
 | 环境 | 路径 | 分支 | 后端端口 | 访问地址 |
 |------|------|------|----------|----------|
-| Production | `/home/ubuntu/projects/Barbie` | main | 4273 | uofa.ink/ |
-| Preview | `/home/ubuntu/projects/Barbie-preview` | preview | 4274 | uofa.ink/preview/ |
+| Production | `/home/ubuntu/projects/Barbie` | main | 4273 | barbie.nalanda.online/ |
+| Preview | `/home/ubuntu/projects/Barbie-preview` | preview | 4274 | barbie.nalanda.online/preview/ |
 
 ---
 
@@ -16,10 +16,10 @@
 在 `Barbie-preview/apps/frontend/vite.config.js` 中：
 
 ```javascript
-// 【生产环境】部署到根路径 uofa.ink/
+// 【生产环境】部署到根路径 barbie.nalanda.online/
 // const base = '/';
 //
-// 【开发预览】部署到 uofa.ink/preview/
+// 【开发预览】部署到 barbie.nalanda.online/preview/
 const base = '/preview/';
 ```
 端口从 4273 改为4274
@@ -103,7 +103,7 @@ sudo nano /etc/nginx/sites-available/barbie
 
 ```nginx
 server {
-    server_name uofa.ink;
+    server_name barbie.nalanda.online;
     
     # 前端静态文件
     root /home/ubuntu/projects/Barbie/apps/frontend/dist;
@@ -165,19 +165,19 @@ server {
 
     # ===== 以下是 Certbot 自动生成的 SSL 配置，保持不变 =====
     listen 443 ssl; # managed by Certbot
-    ssl_certificate /etc/letsencrypt/live/uofa.ink/fullchain.pem; # managed by Certbot
-    ssl_certificate_key /etc/letsencrypt/live/uofa.ink/privkey.pem; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/barbie.nalanda.online/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/barbie.nalanda.online/privkey.pem; # managed by Certbot
     include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
 }
 
 server {
-    if ($host = uofa.ink) {
+    if ($host = barbie.nalanda.online) {
         return 301 https://$host$request_uri;
     } # managed by Certbot
 
     listen 80;
-    server_name uofa.ink;
+    server_name barbie.nalanda.online;
     return 404; # managed by Certbot
 }
 ```
@@ -213,8 +213,8 @@ curl http://localhost/preview/api/v1/auth/sign-up
 ```
 
 从外部访问测试：
-- Production: https://uofa.ink/
-- Preview: https://uofa.ink/preview/
+- Production: https://barbie.nalanda.online/
+- Preview: https://barbie.nalanda.online/preview/
 
 ---
 

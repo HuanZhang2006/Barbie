@@ -1,7 +1,7 @@
 # AWS EC2 Ubuntu 部署完整指南 - Barbie 项目
 
 > **服务器信息**  
-> - 域名: `uofa.ink`  
+> - 域名: `barbie.nalanda.online`  
 > - 公网 IP: `52.60.188.189`  
 > - 区域: Canada (Central)
 
@@ -17,7 +17,7 @@
 | Redis | - | (未使用 - 当前使用内存缓存) |
 
 ```
-用户请求 (uofa.ink)
+用户请求 (barbie.nalanda.online)
     ↓
 ┌─────────────────────────────────────┐
 │         Nginx (:80/:443)            │

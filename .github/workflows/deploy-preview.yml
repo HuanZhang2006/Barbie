@@ -67,7 +67,7 @@ jobs:
             }
             ensure_kv .env.production.local PORT 4274
             ensure_kv .env.production.local SERVER_URL http://localhost:4274
-            ensure_kv .env.production.local FRONTEND_URL https://uofa.ink/preview
+            ensure_kv .env.production.local FRONTEND_URL https://barbie.nalanda.online/preview
             # Telegram bot multi-instance ownership: this deployment claims bots
             # whose runningOn=='preview'. Must differ from the main deployment.
             ensure_kv .env.production.local BARBIE_INSTANCE_ID preview

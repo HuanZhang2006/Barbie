@@ -11,10 +11,10 @@ export default defineConfig(({ mode }) => {
   // BASE PATH 配置 - 根据部署环境选择一个
   // ========================================
   // 
-  // 【生产环境】部署到根路径 uofa.ink/
+  // 【生产环境】部署到根路径 barbie.nalanda.online/
   const base = '/';
   //
-  // 【开发预览】部署到 uofa.ink/preview/
+  // 【开发预览】部署到 barbie.nalanda.online/preview/
   // const base = '/preview/';
   //
   // ========================================
