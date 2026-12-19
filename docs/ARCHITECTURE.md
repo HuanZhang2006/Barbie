@@ -451,7 +451,7 @@ cd apps/frontend && npm run build && npm run preview
 
 ## References
 
-- [Main README](../../README.md)
+- [Main README](../README.md)
 - [Quick Start Guide](../../QUICKSTART.md)
 - [Backend Documentation](../../apps/backend/README.md)
 - [Frontend Documentation](../../apps/frontend/README.md)
